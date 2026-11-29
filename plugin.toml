@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "calibre-web-automated"
 name        = "Calibre-Web-Automated"
-version     = "1.0.0"
+version     = "0.18.0"
 description = "Reading and organising your ebook library"
 without_it  = "No ebook reader"
 upstream    = "https://github.com/crocodilestick/Calibre-Web-Automated"
